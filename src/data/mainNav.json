@@ -46,6 +46,11 @@
           "name": "Smile Gallery",
           "path": "/smile-gallery/",
           "children": []
+        },
+        {
+          "name": "Blog",
+          "path": "/blog/",
+          "children": []
         }
       ]
     },
@@ -168,6 +173,7 @@
       "text": "Book Now",
       "hideText": false,
       "link": "/request-an-appointment/",
+      "newTab": false,
       "modalTarget": "",
       "iconName": "",
       "iconPosition": "before",
