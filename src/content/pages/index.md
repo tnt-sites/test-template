@@ -290,9 +290,9 @@ pageSections:
         id: ''
         text: How to Get Here
         hideText: false
-        link: how-to-get-here
+        link:
         newTab: false
-        modalTarget: ''
+        modalTarget: how-to-get-here
         iconName: ''
         iconPosition: before
         variant: primary
