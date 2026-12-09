@@ -67,7 +67,9 @@
   ],
   "modals": [],
   "head_scripts": [
-    "/* test header script */"
+    "async src=\"https://www.googletagmanager.com/gtag/js?id=G-KWD6C9GTTH\"",
+    "window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag(\"js\", new Date());\ngtag(\"config\", \"G-KWD6C9GTTH\");",
+    "async src=\"//615945.tctm.co/t.js\""
   ],
   "footer_scripts": [
     "/* Test Footer Script */"
