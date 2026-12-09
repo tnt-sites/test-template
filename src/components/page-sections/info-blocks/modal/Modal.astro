@@ -203,7 +203,22 @@ const htmlAttributes = Object.fromEntries(
       }
     }
 
-    
+    .modal.is-vertical {
+        max-width: none;
+        padding: 40px 15px 15px;
+        width: min(45vh, 425px, 85vw);
+        width: min(45dvh, 425px, 85vw);
+    }
+
+    .modal.is-vertical .modal-body,
+    .modal.is-vertical .video {
+        margin-top: 0;
+    }
+
+    .modal.is-vertical .video {
+        aspect-ratio: 9 / 16;
+        width: 100%;
+    }
 
     .modal-header {
       align-items: flex-start;
