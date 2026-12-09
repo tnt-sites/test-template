@@ -205,10 +205,7 @@ const globalModals = [
     {allBrandingFontUrls.map((url) => <link href={url} rel="stylesheet" />)}
     {pageExtraFontLinks.map((url) => <link href={url} rel="stylesheet" />)}
     <slot name="head" />
-    {headScripts.map((script: string) => <script is:inline set:html={script} />)}
-    {(site.headScripts ?? [])
-      .filter((script) => script.code?.trim())
-      .map((script) => <Fragment set:html={script.code} />)}
+    {headScripts.map((script: string) => <Fragment set:html={script} />)}
   </head>
   <body>
     <Fragment>
@@ -230,7 +227,7 @@ const globalModals = [
       import "@choctawnationofoklahoma/lite-vimeo";
       import "@justinribeiro/lite-youtube";
     </script>
-    {footerScripts.map((script: string) => <script is:inline set:html={script} />)}
+    {footerScripts.map((script: string) => <Fragment set:html={script} />)}
 
     <!-- RevenueWell appointment request form. Its own button stays hidden; buttons
          with "Open appointment form" switched on click it to open the pop-up. -->
