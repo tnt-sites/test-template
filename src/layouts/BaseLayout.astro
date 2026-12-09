@@ -206,6 +206,9 @@ const globalModals = [
     {pageExtraFontLinks.map((url) => <link href={url} rel="stylesheet" />)}
     <slot name="head" />
     {headScripts.map((script: string) => <script is:inline set:html={script} />)}
+    {(site.headScripts ?? [])
+      .filter((script) => script.code?.trim())
+      .map((script) => <Fragment set:html={script.code} />)}
   </head>
   <body>
     <Fragment>
