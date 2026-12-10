@@ -210,5 +210,5 @@ pageSections:
     backgroundImage:
       positionVertical: top
       positionHorizontal: center
-description: Meta description test for About Us
+description:
 ---
