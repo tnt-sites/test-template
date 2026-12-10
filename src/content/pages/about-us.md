@@ -142,6 +142,7 @@ pageSections:
         text: Meet the Dentists
         hideText: false
         link: /meet-the-dentists/
+        newTab: false
         modalTarget: ''
         iconName: ''
         iconPosition: before
@@ -158,6 +159,7 @@ pageSections:
         text: Smile Gallery
         hideText: false
         link: /smile-gallery/
+        newTab: false
         modalTarget: ''
         iconName: ''
         iconPosition: before
@@ -174,6 +176,7 @@ pageSections:
         text: Our Dental Technology
         hideText: false
         link: /our-dental-technology/
+        newTab: false
         modalTarget: ''
         iconName: ''
         iconPosition: before
@@ -190,6 +193,7 @@ pageSections:
         text: View Our Services
         hideText: false
         link: /our-services/
+        newTab: false
         modalTarget: ''
         iconName: ''
         iconPosition: before
@@ -206,5 +210,5 @@ pageSections:
     backgroundImage:
       positionVertical: top
       positionHorizontal: center
-description: ''
+description: Meta description test for About Us
 ---
