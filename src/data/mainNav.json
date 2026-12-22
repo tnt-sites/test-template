@@ -71,7 +71,12 @@
         {
           "name": "Restorative Dentistry",
           "path": "/restorative-dentistry/",
-          "children": []
+          "children": [
+            {
+              "name": "Dentures",
+              "path": "/dentures/"
+            }
+          ]
         },
         {
           "name": "Missing Teeth",
