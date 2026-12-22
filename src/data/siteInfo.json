@@ -67,7 +67,7 @@
   ],
   "modals": [],
   "head_scripts": [
-    "<!-- GA4 – TNT Analytics Tracking [ID: G-KWD6C9GTTH] -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-KWD6C9GTTH\"></script>\n<script>\n    window.dataLayer = window.dataLayer || [];\n    function gtag(){dataLayer.push(arguments);}\n    gtag(\"js\", new Date());\n    gtag(\"config\", \"G-KWD6C9GTTH\");\n</script>",
+    "<!-- GA4 TNTga20 -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-KWD6C9GTTH\"></script>\n<script>\n    window.dataLayer = window.dataLayer || [];\n    function gtag(){dataLayer.push(arguments);}\n    gtag('js', new Date());\n    gtag('config', 'G-KWD6C9GTTH');\n</script>\n",
     "<!-- CTM: CallTrackingMetrics -->\n<script async src=\"//615945.tctm.co/t.js\"></script>"
   ],
   "footer_scripts": [],
